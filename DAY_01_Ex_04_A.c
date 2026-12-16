@@ -1,5 +1,7 @@
 #include <stdio.h>
 
+#define METHOD_1 (1)
+
 int main(void) {
     
     int num;                            // Declare a integer varible.
@@ -15,6 +17,9 @@ int main(void) {
     }
     
     // Check, whether a input even or odd.
+#if METHOD_1
+        
+    printf("Method: doing modulus operation \n");
     if (num % 2 == 0) {
         
         printf("%d is even.\n", num);
@@ -24,6 +29,21 @@ int main(void) {
         printf("%d is odd. \n", num);
         
     }
+
+#else 
+
+    printf("Method: doing bitWise checking \n");
+    if (num & 0x01) {
+        
+        printf("%d is odd.\n", num);
+        
+    } else {
+        
+        printf("%d is even.\n", num);
+        
+    }
+
+#endif
     
     return 0;                           // Indicate successful exeuction (or) programme completes successfully..
 }
