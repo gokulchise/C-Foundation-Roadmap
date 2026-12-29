@@ -1,0 +1,2 @@
+AA 12 34 8C
+All 9 capacities and guard bytes: PASS
