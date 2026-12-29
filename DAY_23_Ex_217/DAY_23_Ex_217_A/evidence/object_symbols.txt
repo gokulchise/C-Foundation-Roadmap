@@ -1,0 +1,5 @@
+                 U exit
+                 U fprintf
+0000000000000000 T main
+                 U printf
+                 U stderr
