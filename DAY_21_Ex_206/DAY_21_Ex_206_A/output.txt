@@ -1,0 +1,3 @@
+100 ms: sample=365 (0.1 C units)
+200 ms: I/O error, last good sample retained
+Recovery, configuration, lifecycle: PASS
