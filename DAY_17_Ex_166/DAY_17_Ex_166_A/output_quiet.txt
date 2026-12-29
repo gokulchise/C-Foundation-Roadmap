@@ -1,0 +1,4 @@
+--- Configurable Industrial Firmware ---
+SENSOR=1 PROTECTION=1 UART=1 LOGGING=0 TELEMETRY=0
+Fault latch: ACTIVE; relay OFF; alarm ON
+All included checks: PASSED

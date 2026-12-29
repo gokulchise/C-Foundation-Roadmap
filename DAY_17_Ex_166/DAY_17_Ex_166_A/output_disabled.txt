@@ -1,0 +1,4 @@
+--- Configurable Industrial Firmware ---
+SENSOR=0 PROTECTION=0 UART=0 LOGGING=0 TELEMETRY=0
+Sensor disabled; outputs remain inactive
+All included checks: PASSED

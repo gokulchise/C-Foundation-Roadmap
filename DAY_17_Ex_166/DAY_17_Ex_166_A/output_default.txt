@@ -1,0 +1,13 @@
+--- Configurable Industrial Firmware ---
+SENSOR=1 PROTECTION=1 UART=1 LOGGING=1 TELEMETRY=1
+[LOG:App_Init] Initialized; outputs safe
+[LOG:main] Evaluation test: 0
+[LOG:App_Step] Temperature=365; fault=No fault
+[TX] temp=365,fault=0,relay=1,alarm=0
+[LOG:App_Step] Temperature=850; fault=Overtemperature
+[TX] temp=850,fault=1,relay=0,alarm=1
+[LOG:App_Step] Temperature=400; fault=Overtemperature
+[TX] temp=400,fault=1,relay=0,alarm=1
+Fault latch: ACTIVE; relay OFF; alarm ON
+[LOG:App_Init] Initialized; outputs safe
+All included checks: PASSED
