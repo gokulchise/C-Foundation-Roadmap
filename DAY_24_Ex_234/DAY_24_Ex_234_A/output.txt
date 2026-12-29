@@ -1,0 +1,2 @@
+Mean=5.000 Sample variance=4.571429
+Streaming statistics PASS
