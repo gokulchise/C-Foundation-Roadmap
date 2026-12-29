@@ -1,0 +1,2 @@
+First event accepted; next accepted after 100 ms across rollover
+Injected clock boundary tests: PASS
