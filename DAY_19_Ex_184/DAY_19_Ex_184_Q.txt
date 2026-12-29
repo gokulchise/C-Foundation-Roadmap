@@ -1,0 +1,10 @@
+Exercise 184 — Versioned Frame Validation with CRC-16
+
+Objective: 
+	Validate packet version, sequence number, payload length and CRC before accepting data.
+
+
+	Version		Sequence 	Length 		Payload 	CRC 
+	   1B 		  2B 		  1B 		  NB 		 2B
+
+Version 1 binary communication frame
