@@ -1,0 +1,8 @@
+t=100 sensor=0 value=365 OK relay=1 alarm=0
+t=200 sensor=0 value=850 LIMIT relay=0 alarm=1
+t=200 sensor=1 value=3300 OK relay=0 alarm=1
+t=300 sensor=0 value=400 OK relay=0 alarm=1
+t=400 sensor=0 value=400 OK relay=0 alarm=1
+t=400 sensor=1 value=0 IO_ERROR relay=0 alarm=1
+Events=6 Faults=2 Latch=ACTIVE
+All checks: PASSED
