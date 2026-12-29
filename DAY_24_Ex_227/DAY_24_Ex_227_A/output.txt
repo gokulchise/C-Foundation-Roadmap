@@ -1,0 +1,3 @@
+radix=2 float bits=24 double bits=53
+sum=0.30000000000000004 target=0.29999999999999999 equal=NO next=0.30000000000000004
+Representable-neighbor check PASS
