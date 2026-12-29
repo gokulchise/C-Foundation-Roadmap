@@ -1,0 +1,1 @@
+1000 arrays: ordering, permutation, reversal, idempotence PASS
