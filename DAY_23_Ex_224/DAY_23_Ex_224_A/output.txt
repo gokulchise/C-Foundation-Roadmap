@@ -1,0 +1,1 @@
+Initialized, zero and const storage PASS
