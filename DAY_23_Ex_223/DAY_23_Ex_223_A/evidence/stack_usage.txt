@@ -1,0 +1,3 @@
+/mnt/data/c_mastery_217_236/day23/ex223/main.c:5:6:Transform	16	static
+/mnt/data/c_mastery_217_236/day23/ex223/main.c:11:10:LocalBuffer	304	static
+/mnt/data/c_mastery_217_236/day23/ex223/main.c:20:5:main	32	static
