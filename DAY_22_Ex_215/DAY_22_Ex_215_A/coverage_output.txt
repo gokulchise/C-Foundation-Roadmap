@@ -1,0 +1,11 @@
+All classifier boundaries: PASS
+File 'classify.c'
+Lines executed:100.00% of 4
+Branches executed:100.00% of 4
+Taken at least once:100.00% of 4
+No calls
+Creating 'classify.c.gcov'
+
+Lines executed:100.00% of 4
+main.c:8: FAIL: Classify(100)==NORMAL
+Boundary mutant detected: PASS
