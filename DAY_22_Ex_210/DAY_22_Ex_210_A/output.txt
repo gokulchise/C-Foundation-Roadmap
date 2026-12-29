@@ -1,0 +1,1 @@
+12 state/event combinations and invalid inputs: PASS
