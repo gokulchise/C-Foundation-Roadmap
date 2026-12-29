@@ -1,0 +1,2 @@
+Channel=3 Interval=1000 Enabled=1 Revision=3
+48 bit corruptions, malformed inputs, boundaries, transactional commit: PASS
