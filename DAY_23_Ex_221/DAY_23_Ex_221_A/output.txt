@@ -1,0 +1,1 @@
+Snapshot nibble sum=15
