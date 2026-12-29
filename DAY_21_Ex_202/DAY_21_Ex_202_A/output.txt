@@ -1,0 +1,2 @@
+Interval=200 ms Channel=2
+Transactional configuration: PASS
