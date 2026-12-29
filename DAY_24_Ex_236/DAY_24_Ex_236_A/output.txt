@@ -1,0 +1,4 @@
+raw=2048 mv=1650 cal=1673 filtered=1673
+raw=4095 mv=3300 cal=3356 filtered=2094
+Settled=3356 alarm=ON
+Calibration, filter, alarm and invalid-input preservation PASS
