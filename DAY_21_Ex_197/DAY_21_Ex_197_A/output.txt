@@ -1,0 +1,2 @@
+ADC 2048 -> 1650 mV
+API boundaries: PASS
