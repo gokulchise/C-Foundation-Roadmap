@@ -1,0 +1,1 @@
+Absolute, relative, extreme and invalid comparisons PASS
