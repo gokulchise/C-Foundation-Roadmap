@@ -1,0 +1,14 @@
+
+cal.o:
+000000000000000b T Cal_Apply
+0000000000000000 R cal_offset
+0000000000000000 t offset
+
+main.o:
+                 U Cal_Apply
+                 U cal_offset
+                 U exit
+                 U fprintf
+0000000000000000 T main
+                 U printf
+                 U stderr
