@@ -1,0 +1,2 @@
+SERVICE_UNAVAILABLE; cause=BUS_TIMEOUT
+Error mapping and diagnostic retention: PASS
