@@ -54,3 +54,47 @@ void display_message(int status) {
     }
     
 }
+
+
+/*
+
+#include <stdio.h>
+
+// MACRO definition 
+#define MIN_THRESHOLD_MV    3300U 
+#define MAX_THRESHOLD_MV    3600U
+
+#define DATA_RANGE          5U
+
+// Function declaration 
+int isVoltageNormal(int voltage_mV);
+
+int main(void) {
+
+    int mV_testData[DATA_RANGE] = {
+            2900, 
+            3000,
+            3300,
+            3600,
+            3700
+
+    };
+
+    int iCount; 
+
+    for (iCount = 0; iCount < DATA_RANGE; iCount++) {
+
+        isVoltageNormal(mV_testData[iCount]) ? printf("Voltage NORMAL. \n") : printf("Voltage OUT-OF-RANGE. \n");
+    }
+
+    return 0;               //< Indicate successful execution (or) programme completes successfully..
+}
+
+// Function definition 
+int isVoltageNormal(int voltage_mV) {
+
+    return (voltage_mV >= MIN_THRESHOLD_MV && voltage_mV <= MAX_THRESHOLD_MV);
+}
+
+
+*/
