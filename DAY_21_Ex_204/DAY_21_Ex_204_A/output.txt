@@ -1,0 +1,2 @@
+Acquire 0,1; fail 2; release 1,0
+Reverse-order cleanup: PASS
