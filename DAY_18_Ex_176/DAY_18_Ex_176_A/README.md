@@ -1,3 +1,0 @@
-# Exercise 176 — Callback-Driven Multi-Sensor Monitoring Framework
-Build: `gcc -std=c11 -Wall -Wextra -Wpedantic -Wconversion -Werror main.c monitor.c -o ex176`
-Run: `./ex176`. Two simulated sensors report at 100 ms and 200 ms intervals. Observers run in registration order. Sensor I/O failure is distinct from a zero reading. A simulated protection callback latches limit or I/O failures. This is an educational single-threaded demonstration, not actual safety-control firmware. Event pointers are valid only during the callback. Polling coalesces missed periods; callbacks and contexts must remain valid. Keep assertions enabled for this exercise's test harness.
